@@ -4,7 +4,7 @@ An AI assistant that reads your email, suggests what to do about it, and only ac
 
 I built this for the hackathon problem "A3. A personal staff for everyone".
 
-**Demo video:** (paste the link here)
+**Demo video:** https://drive.google.com/file/d/1hq2h_LxeHjlK0Q9D7aVQ9OdFSWX-9rKW/view?usp=drivesdk
 
 ## Why I built it
 
